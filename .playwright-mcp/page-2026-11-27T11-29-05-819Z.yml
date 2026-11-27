@@ -1,0 +1,226 @@
+- generic [active] [ref=f16e1]:
+  - banner [ref=f16e2]:
+    - navigation "Main navigation" [ref=f16e3]:
+      - link "SUT" [ref=f16e4] [cursor=pointer]:
+        - /url: /
+        - 'img "Best Website for Practice Automation Testing: Free UI and REST API Examples and Apps. Using Cypress, Playwright, Selenium, WebdriverIO and Postman." [ref=f16e5]'
+        - text: Practice
+      - generic [ref=f16e6]:
+        - list [ref=f16e7]:
+          - listitem [ref=f16e8]:
+            - button "Demos" [ref=f16e9] [cursor=pointer]
+          - listitem [ref=f16e10]:
+            - link "Tools" [ref=f16e11] [cursor=pointer]:
+              - /url: /#tools
+          - listitem [ref=f16e12]:
+            - link "Tips" [ref=f16e13] [cursor=pointer]:
+              - /url: /tips
+          - listitem [ref=f16e14]:
+            - link "Test Cases" [ref=f16e15] [cursor=pointer]:
+              - /url: /test-cases
+          - listitem [ref=f16e16]:
+            - link "API Testing" [ref=f16e17] [cursor=pointer]:
+              - /url: /notes/api/api-docs/
+          - listitem [ref=f16e18]:
+            - link "About" [ref=f16e19] [cursor=pointer]:
+              - /url: /about
+        - list
+        - link "Free ISTQB Mock Exams" [ref=f16e20] [cursor=pointer]:
+          - /url: https://istqb.expandtesting.com/
+  - main [ref=f16e21]:
+    - alert [ref=f16e28]:
+      - text: Your password is invalid!
+      - button "Close" [ref=f16e29] [cursor=pointer]
+    - paragraph [ref=f16e31]:
+      - text: Do you enjoy this platform? ❤️
+      - link "Buy us a coffee" [ref=f16e32] [cursor=pointer]:
+        - /url: https://www.buymeacoffee.com/expandtesting
+    - generic [ref=f16e33]:
+      - insertion [ref=f16e35]:
+        - generic [ref=f16e38]:
+          - heading "These are topics related to the article that might interest you" [level=2] [ref=f16e40]: Discover more
+          - link "Secure Networks" [ref=f16e41] [cursor=pointer]
+          - link "Try Dev Tools" [ref=f16e46] [cursor=pointer]
+          - link "Try Cloud Tools" [ref=f16e51] [cursor=pointer]
+          - link "Source Robotics" [ref=f16e56] [cursor=pointer]
+          - link "Testing best practices" [ref=f16e61] [cursor=pointer]
+          - link "Audit Security" [ref=f16e66] [cursor=pointer]
+          - link "Automation testing services" [ref=f16e71] [cursor=pointer]
+          - link "Automated testing scripts" [ref=f16e76] [cursor=pointer]
+      - generic [ref=f16e82]:
+        - generic [ref=f16e83]:
+          - navigation "breadcrumb mb-2" [ref=f16e84]:
+            - list [ref=f16e85]:
+              - listitem [ref=f16e86]:
+                - link "Home" [ref=f16e87] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=f16e88]: / Login Page
+          - heading "Test Login page for Automation Testing Practice" [level=1] [ref=f16e89]
+          - generic [ref=f16e91]:
+            - paragraph [ref=f16e92]:
+              - text: This Test Login page is designed for automation testing practice. Test various positive and negative login scenarios in a testing environment.
+              - link "Automation practice website" [ref=f16e93] [cursor=pointer]
+            - paragraph [ref=f16e97]: You can use this login page for practicing with Selenium or other tools like Playwright, Cypress, etc.
+            - paragraph [ref=f16e98]:
+              - text: Register
+              - link "here" [ref=f16e99] [cursor=pointer]:
+                - /url: /register
+              - text: "or Log in to the secure area with these credentials:"
+            - list [ref=f16e100]:
+              - listitem [ref=f16e101]: "Username: practice"
+              - listitem [ref=f16e102]: "Password: SuperSecretPassword!"
+            - paragraph
+          - generic [ref=f16e107]:
+            - generic [ref=f16e108]:
+              - generic [ref=f16e109]:
+                - generic [ref=f16e110]: Username
+                - textbox "Username" [ref=f16e111]
+              - generic [ref=f16e112]:
+                - generic [ref=f16e113]: Password
+                - textbox "Password" [ref=f16e114]
+            - button "Login" [ref=f16e115] [cursor=pointer]
+          - generic [ref=f16e116]:
+            - heading "How to test the login page?" [level=2] [ref=f16e117]
+            - generic [ref=f16e118]:
+              - paragraph [ref=f16e119]: If the credentials are correct, you should see a welcome message; otherwise, you will see an error message.
+              - generic:
+                - insertion:
+                  - iframe [ref=f16e121]
+              - paragraph [ref=f16e122]:
+                - text: The login feature is essential for secure websites and is commonly used. Automating the testing of various login scenarios, including different edge cases, is crucial to ensure reliability and security.
+                - link "Login page templates" [ref=f16e123] [cursor=pointer]
+              - heading "How Does Form-Based Authentication Work?" [level=3] [ref=f16e127]
+              - paragraph [ref=f16e128]: "Take a look at this diagram and review the different steps:"
+              - img "How Does Form-Based Authentication Work" [ref=f16e129]
+              - list [ref=f16e130]:
+                - listitem [ref=f16e131]: "Step 1: A client requests access to a protected resource"
+                - listitem [ref=f16e132]: "Step 2: If the client is unauthenticated, the server redirects the client to a login page"
+                - listitem [ref=f16e133]:
+                  - text: "Step 3: The client submits the login form to the server"
+                  - link "Login page templates" [ref=f16e134] [cursor=pointer]
+                - listitem [ref=f16e138]: "Step 4: If the login succeeds, the server redirects the client to the resource. If the login fails, the client is redirected to an error page"
+        - generic [ref=f16e140]:
+          - heading "Login Automation Test Cases" [level=2] [ref=f16e141]
+          - insertion [ref=f16e143]:
+            - generic [ref=f16e146]:
+              - heading "These are topics related to the article that might interest you" [level=2] [ref=f16e148]: Discover more
+              - link "Clean Your PC" [ref=f16e149] [cursor=pointer]
+              - link "Learn to Code" [ref=f16e154] [cursor=pointer]
+              - link "Test case management" [ref=f16e159] [cursor=pointer]
+          - paragraph [ref=f16e164]:
+            - text: Below are the test cases for the login page. These test cases cover both positive and negative scenarios to ensure comprehensive testing of the login functionality.
+            - link "Login page templates" [ref=f16e165] [cursor=pointer]
+          - paragraph [ref=f16e169]:
+            - text: To perform these tests, please navigate to this
+            - link "page" [ref=f16e170] [cursor=pointer]:
+              - /url: /login
+          - heading "Login Automation Test Cases" [level=2] [ref=f16e171]
+          - 'heading "Test Case 1: Successful Login" [level=3] [ref=f16e172]'
+          - list [ref=f16e173]:
+            - listitem [ref=f16e174]: Launch the browser.
+            - listitem [ref=f16e175]:
+              - text: Navigate to the
+              - link "login" [ref=f16e176] [cursor=pointer]:
+                - /url: /login
+              - text: page URL.
+            - listitem [ref=f16e177]: Verify that the login page is displayed successfully.
+            - listitem [ref=f16e178]:
+              - text: Enter
+              - strong [ref=f16e179]: Username
+              - text: ":"
+              - code [ref=f16e180]: practice
+              - text: .
+            - listitem [ref=f16e181]:
+              - text: Enter
+              - strong [ref=f16e182]: Password
+              - text: ":"
+              - code [ref=f16e183]: SuperSecretPassword!
+              - text: .
+            - listitem [ref=f16e184]:
+              - text: Click the
+              - strong [ref=f16e185]: Login
+              - text: button.
+            - listitem [ref=f16e186]:
+              - text: Verify that the user is redirected to the
+              - code [ref=f16e187]: /secure
+              - text: page.
+            - listitem [ref=f16e188]: Confirm the success message "You logged into a secure area!" is visible.
+            - listitem [ref=f16e189]:
+              - text: Verify that a
+              - strong [ref=f16e190]: Logout
+              - text: button is displayed.
+          - separator [ref=f16e191]
+          - 'heading "Test Case 2: Invalid Username" [level=3] [ref=f16e192]'
+          - list [ref=f16e193]:
+            - listitem [ref=f16e194]: Launch the browser.
+            - listitem [ref=f16e195]: Navigate to the login page URL.
+            - listitem [ref=f16e196]: Verify that the login page is displayed successfully.
+            - listitem [ref=f16e197]:
+              - text: Enter an incorrect
+              - strong [ref=f16e198]: Username
+              - text: (e.g.,
+              - code [ref=f16e199]: wrongUser
+              - text: ).
+            - listitem [ref=f16e200]:
+              - text: Enter
+              - strong [ref=f16e201]: Password
+              - text: ":"
+              - code [ref=f16e202]: SuperSecretPassword!
+              - text: .
+            - listitem [ref=f16e203]:
+              - text: Click the
+              - strong [ref=f16e204]: Login
+              - text: button.
+            - listitem [ref=f16e205]: Verify that an error message "Invalid username." is displayed.
+            - listitem [ref=f16e206]: Ensure the user remains on the login page.
+          - separator [ref=f16e207]
+          - 'heading "Test Case 3: Invalid Password" [level=3] [ref=f16e208]'
+          - list [ref=f16e209]:
+            - listitem [ref=f16e210]: Launch the browser.
+            - listitem [ref=f16e211]: Navigate to the login page URL.
+            - listitem [ref=f16e212]: Verify that the login page is displayed successfully.
+            - listitem [ref=f16e213]:
+              - text: Enter
+              - strong [ref=f16e214]: Username
+              - text: ":"
+              - code [ref=f16e215]: practice
+              - text: .
+            - listitem [ref=f16e216]:
+              - text: Enter an incorrect
+              - strong [ref=f16e217]: Password
+              - text: (e.g.,
+              - code [ref=f16e218]: WrongPassword
+              - text: ).
+            - listitem [ref=f16e219]:
+              - text: Click the
+              - strong [ref=f16e220]: Login
+              - text: button.
+            - listitem [ref=f16e221]: Verify that an error message "Invalid password." is displayed.
+            - listitem [ref=f16e222]: Ensure the user remains on the login page.
+    - insertion [ref=f16e224]:
+      - generic [ref=f16e227]:
+        - heading "These are topics related to the article that might interest you" [level=2] [ref=f16e229]: Discover more
+        - link "Automation practice website" [ref=f16e230] [cursor=pointer]
+        - link "Cypress testing course" [ref=f16e235] [cursor=pointer]
+        - link "REST API testing" [ref=f16e240] [cursor=pointer]
+        - link "Login page templates" [ref=f16e245] [cursor=pointer]
+        - link "Secure login solutions" [ref=f16e250] [cursor=pointer]
+        - link "Login form validation" [ref=f16e255] [cursor=pointer]
+        - link "Software testing tools" [ref=f16e260] [cursor=pointer]
+        - link "Browse Reference" [ref=f16e265] [cursor=pointer]
+  - insertion [ref=f16e271]:
+    - generic [ref=f16e274]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f16e276]: Discover more
+      - link "Compare Browsers" [ref=f16e277] [cursor=pointer]
+      - link "Find Tech Guides" [ref=f16e282] [cursor=pointer]
+      - link "Authentication security guide" [ref=f16e287] [cursor=pointer]
+  - contentinfo [ref=f16e292]:
+    - generic [ref=f16e297]:
+      - heading "Practice Test Automation WebSite for Web UI and Rest API" [level=4] [ref=f16e298]
+      - paragraph [ref=f16e299]:
+        - text: "Version: caf1f917 | Copyright"
+        - link "Expand Testing" [ref=f16e300] [cursor=pointer]:
+          - /url: https://expandtesting.com/
+        - text: "2026"
+        - link "Software testing tools" [ref=f16e301] [cursor=pointer]
+  - generic [ref=f16e305] [cursor=pointer]

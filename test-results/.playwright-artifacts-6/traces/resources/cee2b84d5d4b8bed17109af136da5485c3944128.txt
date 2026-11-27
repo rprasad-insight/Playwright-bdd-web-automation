@@ -1,0 +1,1 @@
+0{"sid":"kErylyQp_wkgB4VyAAZU","upgrades":["websocket"],"pingInterval":10000,"pingTimeout":30000,"maxPayload":1000000}

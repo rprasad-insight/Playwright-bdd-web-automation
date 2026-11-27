@@ -1,0 +1,79 @@
+- generic [active] [ref=f16e1]:
+  - banner [ref=f16e2]:
+    - navigation "Main navigation" [ref=f16e3]:
+      - link "SUT" [ref=f16e4] [cursor=pointer]:
+        - /url: /
+        - 'img "Best Website for Practice Automation Testing: Free UI and REST API Examples and Apps. Using Cypress, Playwright, Selenium, WebdriverIO and Postman." [ref=f16e5]'
+        - text: Practice
+      - generic [ref=f16e6]:
+        - list [ref=f16e7]:
+          - listitem [ref=f16e8]:
+            - button "Demos" [ref=f16e9] [cursor=pointer]
+          - listitem [ref=f16e10]:
+            - link "Tools" [ref=f16e11] [cursor=pointer]:
+              - /url: /#tools
+          - listitem [ref=f16e12]:
+            - link "Tips" [ref=f16e13] [cursor=pointer]:
+              - /url: /tips
+          - listitem [ref=f16e14]:
+            - link "Test Cases" [ref=f16e15] [cursor=pointer]:
+              - /url: /test-cases
+          - listitem [ref=f16e16]:
+            - link "API Testing" [ref=f16e17] [cursor=pointer]:
+              - /url: /notes/api/api-docs/
+          - listitem [ref=f16e18]:
+            - link "About" [ref=f16e19] [cursor=pointer]:
+              - /url: /about
+        - list
+        - link "Free ISTQB Mock Exams" [ref=f16e20] [cursor=pointer]:
+          - /url: https://istqb.expandtesting.com/
+  - main [ref=f16e21]:
+    - insertion [ref=f16e25]:
+      - generic [ref=f16e28]:
+        - heading "These are topics related to the article that might interest you" [level=2] [ref=f16e30]: Discover more
+        - link "Automation practice website" [ref=f16e31] [cursor=pointer]
+        - link "Cypress testing course" [ref=f16e36] [cursor=pointer]
+        - link "REST API testing" [ref=f16e41] [cursor=pointer]
+    - alert [ref=f16e49]:
+      - text: You logged into a secure area!
+      - button "Close" [ref=f16e50] [cursor=pointer]
+    - paragraph [ref=f16e52]:
+      - text: Do you enjoy this platform? ❤️
+      - link "Buy us a coffee" [ref=f16e53] [cursor=pointer]:
+        - /url: https://www.buymeacoffee.com/expandtesting
+    - generic [ref=f16e54]:
+      - generic [ref=f16e57]:
+        - navigation "breadcrumb mb-2" [ref=f16e58]:
+          - list [ref=f16e59]:
+            - listitem [ref=f16e60]:
+              - link "Home" [ref=f16e61] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f16e62]: / Secure Area
+        - heading "Secure Area page for Automation Testing Practice" [level=1] [ref=f16e63]
+        - heading "Hi, practice!" [level=3] [ref=f16e64]
+        - heading "Welcome to the Secure Area. When you are done click logout below." [level=4] [ref=f16e65]
+        - link "View Profile" [ref=f16e66] [cursor=pointer]:
+          - /url: /profile
+        - link "Logout" [ref=f16e67] [cursor=pointer]:
+          - /url: /logout
+      - insertion [ref=f16e69]:
+        - iframe [ref=f16e71]:
+          - iframe [ref=f21e1]:
+            - generic [ref=f22e2]:
+              - link [ref=f22e4] [cursor=pointer]:
+                - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvUnSmh_6b9_0rySu56MqVi-YWlEB-vMhfBN3zb6DGSJVTeIZHaHzLHu7OM-TjgeVvqw8Y4CDJm3l0Ge4KSiy7KHKvCjwawh4QAVvKZqDQQGcw0HAunfU5vjZiE1T6tHgcyNeCWOgZKAkEYY70WjYPF_LrggEqp9--LJmv3991cE2TcUbUtcR-P9KNveiHOXUlaaMiZMwpw5dTDMkyL6tSDn3mC11rj1PXt3570naIER1Hy1wpazx0YFZaH0Dy1tV4nqDfidUvfixNX4XAp3svwz8_7quXx5rLU8FwggcY3jiGpyJ84xnADDpEA0JzqjbnPtPFlfnjT3hkbtRSzdIChBleoqk241r_HcVIHJMG_5owZi4TFzUj4u6lhgqqoh4oyBRg0bH2j4gu1pLoI_o4OORQcI_Cbhxwmja3KozxENJaNAmU20RaU8GydX81ZvMHInqw6xEFjsEjM_-rV065Sq41WyAcj2V46V7fXognLqTFXtoTqqkY_RPuCcPup5O1gS5zFCGBlp6264KvfJSSoVRK4DTQEY1Q8b6D-faUdjJhmJPJB7T2js1QMIQDw3dhDYmMN7jZTuAgUU3heBecilCubuo-zSZRnS5uN316f7FfzoUIExluus5qrQ4RilZ3ytluGKtpPaSvJ5Ki9Nes5Hqsdj1AkExUerTV8rdaSielP58C4jFMJA4-uofnhJRp_jy-FL8NuYyVON9TkvxnrvSaiteHwpoLy0NgIwhlFPOPyO0EeO3q3ErgfFZ3_0hj_8dWYU3q4tyKVMUBY9JWOC-kGPC4rx_S87QvNxu-P7LVY6ytkqkg1_LgEpet3sie9IxCN7x0hKLO17Bc99vMGPCcvCw1AGmV7WXkp75GIASsGptEBPd8gRTdJ1N6W2kScje6zYJu2NYzkq68xbgzfzsdd9SHjW_KbjXHSdEg5dKV1l-HDNfllIwkdSv5ZPiLq6YPvGd2dTtx3N3ycDfxXHGBOxDD5OlPKJLTTXWUIC7PMHFDFzl9taYm6NhK39m7IH9dpBDChKBmujY2rV7VAbU2L57G5gDlbk_kyvqc5LUo8V69vvCbMifh_cn2NYHyh8Jt0ZlDj4SJRBAcQ8KFN3kP1ex0xb0F9bRroOtYNDn6iG5X1xJIolvNw9cwPFSggA7l3rwFNYGtV4tc5ZGtT8CeGCfYBlDLU519YYinwO08BYqPdCbZZFQbvHi2DgBJNFkWmJAlIJqAtThsc4K3J3pPviK0ZAFL4qj27bpM2t_xtRo0I8zBGSNu3wZa4GkrCJFJXSIwy_-fPNZeTZxwn-gD6wZTjMrcEPWKzGYZY1--O9DmPQzFb_TAO65QiUmhnXwhPQ0M7mEBFyipnNv-nBX5yUZ70OqrkltlfBzk1mVs6tfeheVlOwqt1-kldErQW69M0_e_qNoEi1CirNTjtOiin49CPgkHEAotb5piA-AkDDxB3cPo7MGEY1_lm-3kz9mEqAHK1oAqnPSkgFXUnO_4LPRUfNeNzx9Y9fJrS6AcM3KjoqGcpXliWeULkjadYq6TklvFu5el9n8eyWcGrEomcLYTLdkqifGh35eCjION7hShKPUAENNTwgOYWzm_KdfEeH2zC_0ZedsKXCujqOUc1XYnZIlgzZANjJmoY0Xn9YRRpfNJsrQeIi2G3OVQYKt0Lo_0WwZsPKYKcBNGdBONHheNl7I84ecss0ijA67a_JHgdHzAZA9By1cSeQG-5qNDj-njK8Gv6sNWlrM8KVlh19zABcOkSrf15Exs6ez9-4U7ccCIAgc-OdmHvzl56Y-b9YzHjFtddET8LGzUHSstpHv-M_OXmzI2RwDCaoez3bEPxJ0zsR_D5iF7hy_btlmMTifugUNqRJl6Qe62a0aYhDBryW8C_RlFGTS9fNJtxClt1acGUHn8Sd0r0SBP3M3anZKzPw-lH1aoIvFldfNWtXcJe8Mpe8iP8iQykXK5_S4AhLVUzAVvESJXM4_zIOf5ke3Ht_qVKNbrmg2wlxr9CMT5P_P8FZsN8CtTjwa-trhKwJC-VMpg8kBmXsYnDjjNlxzacpH4ltz5bREQIStRUxiEkQCb0MfXe4iHH5Ee_ocSAUBh9KPsQhueOYIk4lHW4coA_bNTi&sai=AMfl-YQerjHTRL_-p6WY3X4g8CHoq1zOVX7jyMo5JuF_lwZLR7Q6LgzjiAr6yr0xHwufgL0KH-WBdMffoelBUlgu-aky-BcJCeQhOvjjl_86l3GE0Q6_j9VP-tekmRNF_fxf3Gtf4sjrwACayI7AeSev76SqlXnC4W3Dl4yiv31kFuHwTY5k1aeEw6fCugG396pYXwNYBKTYlm1cBoSWzB1JI6vjq6QckCBbnFdBJLFtp2-8MW97R1i1Q5nIoa5iBO0baZue0Tn9iTO7ck679AYrBZMiaYGa5nSywiC511zS30vrNhVrEj9Yz9_S6H2sMIUcwKyAKokw5FjXZW1fQJnj4SaSU-RKCq7KkPXwXzlo-kMTafuiiZDdQIlh3W2vDADjgyzMf1feVxc6j6T6t8fDyFsEF9YqWxfdfFHgiM9z4w_7mr79AUi62hrU6csQCh8v-Y5o0yLz-r1ee-HXQRCem_jC73KS6EsVqSZDlI3m1FIJ9WmhEPZrBbrOIGpLfieyio7QF0Z0jJc1wj97X-yL_AtJ-x3XgnrylQcIvgzOhkovvbGBoSveL_IOBEcxiQ9i3joE1qNCost7Ma3-PoP3KbpuQTousk_dnTI8LubsKdJH0go0W8WubdoEWvrPpis3W3IRjJOMw0kVzZThwFXHRCF5u2qRrjYajA9QhKZH3DPm_AXSY6tcl7XqYn-FcnJDcL695tPrboTqd0efgMZ6alWhxaIwWkHuAtEYnj6KEcWI-PIEdyxuimTRVngoHutcODwmCv0haVRAy4Ipyqbyjh6Ow0gQw2EKb2IOJze3Cc_mtc09ZaDbuHgrJsXmyDmuCPvfcxxl89zZ8oIEr9pqsd4G4SBhFlmQys9YKaaV8ouaB-qGqqpKfaaXK-z9cSedsk4S7mdB_NA0SXUODBejou_BFZRllE4CSHaPAuwq4Q&sig=Cg0ArKJSzDGKDtQsBI1D&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://business.google.com/in/start/google-ads/lg/test/sfa/%3Fsubid%3Din-en-adon-awa-dis-a-ahns!o3~AMsySZbaTcnwcF27trF-HlHP-Tv-~437212507~630630012~244713713~OPTID-8073208%26utm_source%3Dawa%26utm_medium%3Ddv360%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23404342702
+                - img "Advertisement" [ref=f22e5]
+              - generic [ref=f22e6]:
+                - generic:
+                  - generic [ref=f22e7] [cursor=pointer]
+                  - button [ref=f22e12] [cursor=pointer]
+  - contentinfo [ref=f16e72]:
+    - generic [ref=f16e77]:
+      - heading "Practice Test Automation WebSite for Web UI and Rest API" [level=4] [ref=f16e78]
+      - paragraph [ref=f16e79]:
+        - text: "Version: caf1f917 | Copyright"
+        - link "Expand Testing" [ref=f16e80] [cursor=pointer]:
+          - /url: https://expandtesting.com/
+        - text: "2026"
+        - link "Software testing tutorials" [ref=f16e81] [cursor=pointer]
+  - generic [ref=f16e85] [cursor=pointer]

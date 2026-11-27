@@ -1,0 +1,87 @@
+- generic [active] [ref=f26e1]:
+  - banner [ref=f26e2]:
+    - navigation "Main navigation" [ref=f26e3]:
+      - link "SUT" [ref=f26e4] [cursor=pointer]:
+        - /url: /
+        - 'img "Best Website for Practice Automation Testing: Free UI and REST API Examples and Apps. Using Cypress, Playwright, Selenium, WebdriverIO and Postman." [ref=f26e5]'
+        - text: Practice
+      - generic [ref=f26e6]:
+        - list [ref=f26e7]:
+          - listitem [ref=f26e8]:
+            - button "Demos" [ref=f26e9] [cursor=pointer]
+          - listitem [ref=f26e10]:
+            - link "Tools" [ref=f26e11] [cursor=pointer]:
+              - /url: /#tools
+          - listitem [ref=f26e12]:
+            - link "Tips" [ref=f26e13] [cursor=pointer]:
+              - /url: /tips
+          - listitem [ref=f26e14]:
+            - link "Test Cases" [ref=f26e15] [cursor=pointer]:
+              - /url: /test-cases
+          - listitem [ref=f26e16]:
+            - link "API Testing" [ref=f26e17] [cursor=pointer]:
+              - /url: /notes/api/api-docs/
+          - listitem [ref=f26e18]:
+            - link "About" [ref=f26e19] [cursor=pointer]:
+              - /url: /about
+        - list
+        - link "Free ISTQB Mock Exams" [ref=f26e20] [cursor=pointer]:
+          - /url: https://istqb.expandtesting.com/
+  - main [ref=f26e21]:
+    - alert [ref=f26e28]:
+      - text: You logged into a secure area!
+      - button "Close" [ref=f26e29] [cursor=pointer]
+    - paragraph [ref=f26e31]:
+      - text: Do you enjoy this platform? ❤️
+      - link "Buy us a coffee" [ref=f26e32] [cursor=pointer]:
+        - /url: https://www.buymeacoffee.com/expandtesting
+    - generic [ref=f26e33]:
+      - insertion [ref=f26e35]:
+        - generic [ref=f26e38]:
+          - heading "These are topics related to the article that might interest you" [level=2] [ref=f26e40]: Discover more
+          - link "Automation practice website" [ref=f26e41] [cursor=pointer]
+          - link "Cypress testing course" [ref=f26e46] [cursor=pointer]
+          - link "REST API testing" [ref=f26e51] [cursor=pointer]
+          - link "Login page templates" [ref=f26e56] [cursor=pointer]
+          - link "Secure login systems" [ref=f26e61] [cursor=pointer]
+          - link "Login testing tools" [ref=f26e66] [cursor=pointer]
+          - link "Software testing tutorials" [ref=f26e71] [cursor=pointer]
+          - link "Browse Reference" [ref=f26e76] [cursor=pointer]
+      - generic [ref=f26e83]:
+        - navigation "breadcrumb mb-2" [ref=f26e84]:
+          - list [ref=f26e85]:
+            - listitem [ref=f26e86]:
+              - link "Home" [ref=f26e87] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f26e88]: / Secure Area
+        - heading "Secure Area page for Automation Testing Practice" [level=1] [ref=f26e89]
+        - heading "Hi, practice!" [level=3] [ref=f26e90]
+        - heading "Welcome to the Secure Area. When you are done click logout below." [level=4] [ref=f26e91]
+        - link "View Profile" [ref=f26e92] [cursor=pointer]:
+          - /url: /profile
+        - link "Logout" [ref=f26e93] [cursor=pointer]:
+          - /url: /logout
+      - insertion [ref=f26e95]:
+        - generic [ref=f26e98]:
+          - heading "These are topics related to the article that might interest you" [level=2] [ref=f26e100]: Discover more
+          - link "Secure Networks" [ref=f26e101] [cursor=pointer]
+          - link "Try Cloud Tools" [ref=f26e106] [cursor=pointer]
+          - link "Try Dev Tools" [ref=f26e111] [cursor=pointer]
+          - link "Source Robotics" [ref=f26e116] [cursor=pointer]
+          - link "Testing best practices" [ref=f26e121] [cursor=pointer]
+          - link "Automation testing tools" [ref=f26e126] [cursor=pointer]
+          - link "Clean Your PC" [ref=f26e131] [cursor=pointer]
+          - link "Audit Security" [ref=f26e136] [cursor=pointer]
+  - generic [ref=f26e141]:
+    - insertion:
+      - iframe [ref=f26e143]
+  - contentinfo [ref=f26e144]:
+    - generic [ref=f26e149]:
+      - heading "Practice Test Automation WebSite for Web UI and Rest API" [level=4] [ref=f26e150]
+      - paragraph [ref=f26e151]:
+        - text: "Version: caf1f917 | Copyright"
+        - link "Expand Testing" [ref=f26e152] [cursor=pointer]:
+          - /url: https://expandtesting.com/
+        - text: "2026"
+        - link "Software testing tutorials" [ref=f26e153] [cursor=pointer]
+  - generic [ref=f26e157] [cursor=pointer]
